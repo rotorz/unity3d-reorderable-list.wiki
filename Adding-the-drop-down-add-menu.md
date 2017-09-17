@@ -2,7 +2,7 @@
 
 <sup>[[Home]] | [[Examples]]</sup>
 
-﻿sThe drop-down add menu button is automatically displayed when there is at least one
+﻿The drop-down add menu button is automatically displayed when there is at least one
 subscriber to the `ReorderableListControl.AddMenuClicked` event. The presentation of the
 button varies depending upon whether the regular add button is also shown.
 

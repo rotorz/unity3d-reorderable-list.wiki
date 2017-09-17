@@ -56,7 +56,7 @@ be cached alongside list control instance.
 list adaptor. Selection state can be efficiently represented using a hash set collection.
 
 - **[[Adding the drop down add menu]]**<br/>
-  sThe drop-down add menu button is automatically displayed when there is at least one
+  The drop-down add menu button is automatically displayed when there is at least one
 subscriber to the `ReorderableListControl.AddMenuClicked` event. The presentation of the
 button varies depending upon whether the regular add button is also shown.
 
