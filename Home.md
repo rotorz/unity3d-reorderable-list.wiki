@@ -1,6 +1,6 @@
 <!-- GENERATED OUTPUT -->
 
-﻿Welcome to the unity3d-reorderable-list wiki!
+﻿Welcome to the 'rotorz/unity3d-reorderable-list' wiki!
 
 
 <br/>[[Next Page &gt;|Control Interface]]
